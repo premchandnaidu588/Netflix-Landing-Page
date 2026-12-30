@@ -41,7 +41,7 @@ No installation needed — just open in a browser.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/alekhyaGontla/Netflix-CSS.git
+   git clone https://github.com/premchandnaidu588/Netflix-Landing-Page.git
    cd Netflix-CSS
    ```
 
